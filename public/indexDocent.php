@@ -1,8 +1,8 @@
 <?php
 
 ?>
-
-<!DOCTYPE html>
+<!-- Jayden Maakt Docent -->
+<!DOCTYPE html>  
 <html lang="en">
 <head>
     <meta charset="UTF-8">
